@@ -1,42 +1,39 @@
-# Welcome
+# PEE30 - Project Electrical Engineering
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "PEE30 - Project Electrical Engineering" te verspreiden.
 
-## Wiki features
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/PEE30/issues) aan.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+[Project Omschrijving](Project Omschrijving.md) | [Aandrijving](Aandrijving.md) | [Belasting](Belasting.md)  |  [Main Control Unit](Mcu.md)
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+## Data Dictionary
 
-Go ahead and try:
+[Data Dictionary zoals vastgesteld op 26 september](DD ELEPEE30.xlsx)
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/pee30.git/wiki
-```
+## Cursushandleiding
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
+- [Cursushandleiding\_PEE30.pdf](Cursushandleiding_ELEPEE30 v1.3_27-08-2019.pdf) om dubbelzijdig af te drukken.
 
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+## Presentaties
 
-[Pygments]: http://pygments.org/
+De in de theorielessen gegeven presentaties kun je hier vinden:
 
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
+[Week1](Presentaties/ELEPEE30_LES1.pptx)
+[Week2](Presentaties/ELEPEE30_LES2.pptx)
+[Week3](Presentaties/ELEPEE30_LES3.pptx)
+[Week4](Presentaties/ELEPEE30_LES4.pptx)
+[Week5](Presentaties/ELEPEE30_LES5.pptx)
+[Week6](Presentaties/ELEPEE30_LES6.pptx)
+[Week7](Presentaties/ELEPEE30_LES7.pptx)
+[Week8](Presentaties/ELEPEE30_LES8.pptx)
 
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+## Eisen aan eisen
 
+- [Good requirements](good_requirements.pdf)
 
-Have fun!
+## Extra studiemateriaal:
+
+- [JESA.](2006 Just Enough Structured Analysis - Yourdon, bookmarked for PEE30.pdf)
+- [Functional modelling](Functional Modelling, annotated for PEE30.pdf)
