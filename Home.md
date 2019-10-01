@@ -1,6 +1,6 @@
 # PEE30 - Project Electrical Engineering
 ![maxresdefault.jpg](https://bitbucket.org/repo/7znBkG9/images/545363690-maxresdefault.jpg = 100x)
-
+<img src="https://bitbucket.org/repo/7znBkG9/images/545363690-maxresdefault.jpg" width="48">
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "PEE30 - Project Electrical Engineering" te verspreiden.
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/PEE30/issues) aan.
