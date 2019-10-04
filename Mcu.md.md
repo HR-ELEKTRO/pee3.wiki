@@ -1,3 +1,5 @@
+[Project Omschrijving](Project Omschrijving.md) | [Aandrijving](Aandrijving.md) | [Belasting](Belasting.md)  |  [Home](Home.md)
+
 De boordcomputer van de Testla is het systeem wat alle signalen van de andere subsystemen ontvangt. Tevens is de boordcomputer verantwoordelijk voor het aansturen van zowel de belasting als het aandrijfsysteem. Daarbij is de boordcomputer het systeem waar de gebruiker de meeste interactie mee heeft. 
 Naast het beheren en besturen is de boordcomputer verantwoordelijk voor het verwarmen van de testomgeving. Dit wordt gedaan middels een DC/DC converter die een 25 Watt verhittingselement moet kunnen aansturen. 
 

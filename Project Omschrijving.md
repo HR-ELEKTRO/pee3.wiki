@@ -1,5 +1,4 @@
-[Home](Home.md)
-
+[Home](Home.md) | [Aandrijving](Aandrijving.md) | [Belasting](Belasting.md)  |  [Main Control Unit](Mcu.md)
 
 De afgelopen jaren is op het gebied van transport veel verandert. Zo is op het gebied van veiligheid veel ontwikkeld maar ook op het gebied van duurzaamheid. Veel auto’s worden tegenwoordig elektrisch aangedreven. Dat maakt dat de motor en de aandrijving goed getest moet worden. Voorheen werd dit gedaan met rollerbanken waarbij door middel van slip van de banden en remschijven de aandrijving volledig wordt getest. Met de komst van elektrische aandrijflijnen is er een nieuwe manier van testen nodig. Het systeem wordt opgebouwd uit drie systemen om zo een system of systems te vormen. Dit is gedaan om sjoemel software te voorkomen. 
 
