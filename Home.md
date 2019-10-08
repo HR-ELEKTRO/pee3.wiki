@@ -12,6 +12,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 [Data Dictionary zoals vastgesteld op 26 september](DD ELEPEE30.xlsx)
 
+## Datasheets
+
+[244478-da-01-en-Igarashi_Motor_SP_3657_50_12V.pdf](Datasheet van de motor)
+[OPB819.pdf](Datasheet van de snelheidssensor)
+
 ## Cursushandleiding
 
 - [Cursushandleiding\_PEE30.pdf](Cursushandleiding_ELEPEE30 v1.3_27-08-2019.pdf) om dubbelzijdig af te drukken.
