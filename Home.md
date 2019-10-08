@@ -14,8 +14,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Datasheets
 
-[244478-da-01-en-Igarashi_Motor_SP_3657_50_12V.pdf](Datasheet van de motor)
-[OPB819.pdf](Datasheet van de snelheidssensor)
+- [244478-da-01-en-Igarashi_Motor_SP_3657_50_12V.pdf](Datasheet van de motor)
+- [OPB819.pdf](Datasheet van de snelheidssensor)
 
 ## Cursushandleiding
 
