@@ -16,6 +16,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 - [Datasheet van de motor](244478-da-01-en-Igarashi_Motor_SP_3657_50_12V.pdf)
 - [Datasheet van de snelheidssensor](OPB819.pdf)
+- [MPPT Tracking](MPPT tracking.pdf)
 
 ## Cursushandleiding
 
