@@ -18,6 +18,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Datasheet van de snelheidssensor](OPB819.pdf)
 - [MPPT Tracking](MPPT tracking.pdf)
 
+
+## Beoordeling
+
+ - [Beoordeling](Beoordeling.pdf)
+
 ## Cursushandleiding
 
 - [Cursushandleiding\_PEE30.pdf](Cursushandleiding_ELEPEE30 v1.3_27-08-2019.pdf) om dubbelzijdig af te drukken.
