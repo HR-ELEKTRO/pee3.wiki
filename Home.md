@@ -39,7 +39,6 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 [Week5](Presentaties/ELEPEE30_LES5.pptx)
 [Week6](Presentaties/ELEPEE30_LES6.pptx)
 [Week7](Presentaties/ELEPEE30_LES7.pptx)
-[Week8](Presentaties/ELEPEE30_LES8.pptx)
 
 
 ## Eisen aan eisen
