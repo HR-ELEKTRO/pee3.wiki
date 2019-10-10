@@ -32,13 +32,13 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 De in de theorielessen gegeven presentaties kun je hier vinden:
 
-[Week1](Presentaties/ELEPEE30_LES1.pptx)
-[Week2](Presentaties/ELEPEE30_LES2.pptx)
-[Week3](Presentaties/ELEPEE30_LES3.pptx)
-[Week4](Presentaties/ELEPEE30_LES4.pptx)
-[Week5](Presentaties/ELEPEE30_LES5.pptx)
-[Week6](Presentaties/ELEPEE30_LES6.pptx)
-[Week7](Presentaties/ELEPEE30_LES7.pptx)
+- [Week1](Presentaties/ELEPEE30_LES1.pptx)
+- [Week2](Presentaties/ELEPEE30_LES2.pptx)
+- [Week3](Presentaties/ELEPEE30_LES3.pptx)
+- [Week4](Presentaties/ELEPEE30_LES4.pptx)
+- [Week5](Presentaties/ELEPEE30_LES5.pptx)
+- [Week6](Presentaties/ELEPEE30_LES6.pptx)
+- [Week7](Presentaties/ELEPEE30_LES7.pptx)
 
 
 ## Eisen aan eisen
