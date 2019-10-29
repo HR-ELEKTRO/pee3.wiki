@@ -10,7 +10,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Data Dictionary
 
-[Data Dictionary zoals vastgesteld op 26 september](DD ELEPEE30.xlsx)
+[Data Dictionary zoals vastgesteld op 29 Oktober](DD ELEPEE30.xlsx)
 
 ## Datasheets
 
