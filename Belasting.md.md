@@ -11,6 +11,6 @@ De testen gaan pas beginnen wanneer het start signaal van de boordcomputer is on
 Naast de mechanische koppeling is het aandrijfsysteem verbonden met de boordcomputer en het aandrijvingssysteem. Indien de belasting actief is zal de gebruiker worden gewaarschuwd door een rode lamp. Echter mag de belasting alleen actief worden indien er een start signaal van de boordcomputer aanwezig is. Tevens moet de gebruiker in geval van nood een noodstop kunnen indrukken wat de complete belasting veilig ontlaad en ontkoppeld van het testsysteem. 
 
 Het aandrijfsysteem voorziet het belastingsysteem van belangrijke informatie. Zo geeft het informatie over het afgegeven motor vermogen aan en de gemeten snelheid. Op deze manier kan het verliesvermogen van de opstelling uitgerekend worden en de efficiëntie van de belasting worden bepaald. Het rendement van de aandrijving wordt verstuurd naar de boordcomputer tezamen met het vermogen en het koppel wat de te testen en de belastingmotor levert. 
-Het belastingsysteem meet de temperatuur van de belasting weerstand en stuurt deze waarde naar de boordcomputer. Daarnaast verstuurd het belastingsysteem het verschil tussen de vermogens setpoint en het actuele vermogen naar de gebruiker.
+Het belastingsysteem meet de temperatuur van de belasting weerstand en stuurt deze waarde naar de boordcomputer. Daarnaast verstuurt het belastingsysteem het verschil tussen de vermogens setpoint en het actuele vermogen naar de gebruiker.
 
 ![Belasting.PNG](https://bitbucket.org/repo/7znBkG9/images/396118428-Belasting.PNG)
