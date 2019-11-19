@@ -9,7 +9,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 [Project Omschrijving](Project Omschrijving.md) | [Aandrijving](Aandrijving.md) | [Belasting](Belasting.md)  |  [Main Control Unit](Mcu.md)
 
 ## Planning van de presentaties op 28 november
-[planning presentatie](Presentatiesweek2.2.xlsx)
+[Planning presentatie](Presentatiesweek2.2.xlsx)
 
 ## Data Dictionary
 
