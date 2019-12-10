@@ -9,11 +9,16 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 [Project Omschrijving](Project Omschrijving.md) | [Aandrijving](Aandrijving.md) | [Belasting](Belasting.md)  |  [Main Control Unit](Mcu.md)
 
 ## Planning van de presentaties op 28 november
-[planning presentatie](Presentatiesweek2.2.xlsx)
+[Planning presentatie](Presentatiesweek2.2.xlsx)
 
 ## Data Dictionary
 
 [Data Dictionary zoals vastgesteld op 29 Oktober](DD ELEPEE30.xlsx)
+
+## Notulen 
+
+ - [Notulen 5 december](Notulen_5_12.pdf)
+
 
 ## Datasheets
 
