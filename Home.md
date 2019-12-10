@@ -17,7 +17,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Notulen 
 
- - [Notulen 5 december](notulen_5_12.pdf)
+ - [Notulen 5 december](Notulen_5_12.pdf)
 
 
 ## Datasheets
