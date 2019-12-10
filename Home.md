@@ -15,6 +15,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 [Data Dictionary zoals vastgesteld op 29 Oktober](DD ELEPEE30.xlsx)
 
+## Notulen 
+
+ - [Notulen 5 december](notulen_5_12.pdf)
+
+
 ## Datasheets
 
 - [Datasheet van de motor](244478-da-01-en-Igarashi_Motor_SP_3657_50_12V.pdf)
