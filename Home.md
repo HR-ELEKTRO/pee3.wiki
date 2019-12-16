@@ -30,6 +30,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Beoordeling
 
  - [Beoordeling](Beoordeling.pdf)
+ - [Beoordeling DT3](BeoordelingDT3.pdf)
 
 ## Cursushandleiding
 
