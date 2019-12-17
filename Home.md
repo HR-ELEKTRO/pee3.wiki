@@ -56,5 +56,6 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 
 ## Extra studiemateriaal:
 
+- MSP430 G2553 bibliotheek. Fork project van [hier](https://bitbucket.org/HR_ELEKTRO/pee30_g2553_library/fork). Documentatie staat op [https://eleems10.bitbucket.io/index.html](https://eleems10.bitbucket.io/index.html)
 - [JESA.](2006 Just Enough Structured Analysis - Yourdon, bookmarked for PEE30.pdf)
 - [Functional modelling](Functional Modelling, annotated for PEE30.pdf)
