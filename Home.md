@@ -26,7 +26,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Beoordeling
 
-% - [Beoordeling DT2](Beoordeling.pdf)
+// - [Beoordeling DT2](Beoordeling.pdf)
  - [Beoordeling DT3](BeoordelingDT3.pdf)
 
 ## Cursushandleiding
