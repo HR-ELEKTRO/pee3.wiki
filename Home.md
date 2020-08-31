@@ -27,7 +27,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Cursushandleiding
 
-- [Cursushandleiding_ELEPEE30 v1.6.pdf](Cursushandleiding_ELEPEE30 v1.6.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding_ELEPEE30v1.6.pdf](Cursushandleiding_ELEPEE30 v1.6.pdf) om dubbelzijdig af te drukken.
 
 
 ## Presentaties
