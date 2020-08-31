@@ -27,15 +27,15 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Cursushandleiding
 
-- [Cursushandleiding\_PEE30.pdf](Cursushandleiding_ELEPEE30 v1.3_27-08-2019.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding_ELEPEE30 v1.6.pdf](Cursushandleiding_ELEPEE30 v1.6.pdf) om dubbelzijdig af te drukken.
 
 
 ## Presentaties
 
 De in de theorielessen gegeven presentaties kun je hier vinden:
 
-- [Week1](Presentaties/ELEPEE30_LES1.pptx)
-- [Week2](Presentaties/ELEPEE30_LES2.pptx)
+- [Week1](Presentaties/ELEPEE30_LES1_2020-2021.pptx)
+- [Week2](Presentaties/ELEPEE30_LES2_2020-2021.pptx)
 - [Week3](Presentaties/ELEPEE30_LES3.pptx)
 - [Week4](Presentaties/ELEPEE30_LES4.pptx)
 - [Week5](Presentaties/ELEPEE30_LES5.pptx)
