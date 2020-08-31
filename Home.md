@@ -13,11 +13,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Data Dictionary
 
-[Data Dictionary zoals vastgesteld op 29 Oktober](DD ELEPEE30.xlsx)
 
 ## Notulen 
-
- - [Notulen 5 december](Notulen_5_12.pdf)
 
 
 ## Datasheets
@@ -29,7 +26,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Beoordeling
 
- - [Beoordeling DT2](Beoordeling.pdf)
+% - [Beoordeling DT2](Beoordeling.pdf)
  - [Beoordeling DT3](BeoordelingDT3.pdf)
 
 ## Cursushandleiding
