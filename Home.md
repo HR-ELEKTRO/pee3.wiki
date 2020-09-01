@@ -42,7 +42,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 - [Week6](Presentaties/ELEPEE30_LES6.pptx)
 - [Week7](Presentaties/ELEPEE30_LES7.pptx)
 
-- [DFD0 - flessenverwerker](/Presentaties/flessenverwerker2.jpg]
+- [DFD0 - flessenverwerker](/Presentaties/flessenverwerker2.jpg)
 
 ## Eisen aan eisen
 
