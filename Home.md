@@ -46,8 +46,8 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 
 ## MASTERCLASS
 
--[Scrum](Presentaties/scrum.pdf)
--[Power Control](Presentaties/ELEPEE30_Masterclass_2020-2021.pptx)
+* [Scrum](Presentaties/scrum.pdf)
+* [Power Control](Presentaties/ELEPEE30_Masterclass_2020-2021.pptx)
 
 ## Eisen aan eisen
 
