@@ -44,6 +44,11 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 
 - [DFD0 - flessenverwerker](Presentaties/flessenverwerker2.jpg)
 
+## MASTERCLASS
+
+-[Scrum](Presentatie/scrum.pdf)
+-[Power Control](Presentaties/ELEPEE30_Masterclass_2020_2021.pptx)
+
 ## Eisen aan eisen
 
 - [Good requirements](good_requirements.pdf)
