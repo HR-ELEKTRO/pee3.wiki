@@ -23,7 +23,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 
 ## Beoordeling
-
+- [Beoordeling T1](Pee30_beoordeling.pdf)
 
 ## Cursushandleiding
 
