@@ -29,6 +29,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 - [Cursushandleiding_ELEPEE30v1.6.pdf](Cursushandleiding_ELEPEE30v1.6.pdf) om dubbelzijdig af te drukken.
 
+## I2C Master / Slave
+
+- [i2c/I2C_PEE30.pdf](i2c/I2C_PEE30.pdf)
 
 ## Presentaties
 
