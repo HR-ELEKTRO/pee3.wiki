@@ -23,7 +23,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 
 ## Beoordeling
-
+- [Beoordeling T1](Pee30_beoordeling.pdf)
 
 ## Cursushandleiding
 
@@ -43,6 +43,11 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 - [Week7](Presentaties/ELEPEE30_LES7.pptx)
 
 - [DFD0 - flessenverwerker](Presentaties/flessenverwerker2.jpg)
+
+## MASTERCLASS
+
+* [Scrum](Presentaties/scrum.pdf)
+* [Power Control](Presentaties/ELEPEE30_Masterclass_2020-2021.pptx)
 
 ## Eisen aan eisen
 
