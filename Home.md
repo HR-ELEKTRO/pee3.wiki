@@ -29,6 +29,18 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 - [Cursushandleiding_ELEPEE30v1.6.pdf](Cursushandleiding_ELEPEE30v1.6.pdf) om dubbelzijdig af te drukken.
 
+## Presentaties
+
+De in de theorielessen gegeven presentaties kun je hier vinden:
+
+- [Week1 presentatie 1](Presentaties/ELEPEE30_LES1_2020-2021.pptx)
+- [Week1 presentatie 2](Presentaties/ELEPEE30_LES2_2020-2021.pptx)
+- [Week2](Presentaties/ELEPEE30_LES3_2020-2021.pptx)
+- [Week3](Presentaties/ELEPEE30_LES4_2020-2021.pptx)
+
+
+- [DFD0 - flessenverwerker](Presentaties/flessenverwerker2.jpg)
+
 ## I2C Master / Slave
 
 - [i2c/I2C_PEE30.pdf](i2c/I2C_PEE30.pdf)
