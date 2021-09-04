@@ -35,7 +35,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 
 - [Week1](Presentaties/ELEPEE30_LES1_2020-2021.pptx)
 - [Week2](Presentaties/ELEPEE30_LES2_2020-2021.pptx)
-- [Week3](Presentaties/ELEPEE30_LES3_2020-2021.pptx)
+- [Week3](Presentaties/ELEPEE30_LES3_2020-20211.pptx)
 - [Week4](Presentaties/ELEPEE30_LES4_2020-2021.pptx)
 
 
