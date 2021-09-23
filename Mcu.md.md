@@ -57,4 +57,4 @@ De volgende gegevens ontvangt de boordcomputer van de belasting:
 •	Overheat
 •	Vermogen en koppel belasting motor
 
-![MCU.PNG](DCD_3.PNG)
+![DCD_3.PNG](DCD_3.PNG)
