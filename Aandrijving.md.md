@@ -1,7 +1,7 @@
 [Home](Home.md)  |  [Belasting](Belasting.md)  |   [Main Control Unit](Mcu.md)  |  [Project Omschrijving](Project Omschrijving.md)
 
 
-Hieronder de functie omschrijving van het aandrijfsysteem wat de klant wenst te hebben. 
+Hieronder de functieomschrijving van het aandrijfsysteem wat de klant wenst te hebben. 
 
 Het aandrijfsysteem is verantwoordelijk voor het correct aansturen van de te testen motor. Het aandrijfsysteem wordt aangesloten op de testmotor, het belastingsysteem en de boordcomputer. Daarnaast is er wegens veiligheid een noodknop verplicht zodoende dat een gebruiker deze kan indrukken bij een calamiteit. Bij het indrukken van de noodknop moet het systeem in een veilige staat worden gebracht.
 
