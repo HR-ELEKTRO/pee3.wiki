@@ -56,4 +56,4 @@ De volgende gegevens ontvangt de boordcomputer van de belasting:
 •	Overspeed
 •	Overheat
 •	Vermogen en koppel belasting motor
-![MCU.PNG](https://bitbucket.org/repo/7znBkG9/images/3687572528-MCU.PNG)
+<!---![MCU.PNG](https://bitbucket.org/repo/7znBkG9/images/3687572528-MCU.PNG)-->
