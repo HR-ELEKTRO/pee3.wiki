@@ -14,4 +14,4 @@ De te testen motor wordt aangedreven door het aandrijfsysteem. Er worden metinge
 Naast bovenstaande functies zijn er een aantal veiligheidssystemen die de testopstelling nauw in de gaten moet houden. Zo meet het aandrijfsysteem continu de spanning en stroom in de schakeling. Deze mag niet over de maxima waardes komen welke zijn aangegeven door de boordcomputer. Indien dat wel gebeurt schakelt het systeem uit en zal deze overload of overvoltage aangeven aan de boordcomputer. Het belastingsysteem heeft een soortgelijk signaal zijnde overload, overspeed en overheat. Indien een van deze signalen laag is zal het aandrijfsysteem direct moeten stoppen. 
 Tevens krijgt het aandrijfsysteem de status van de belasting. Indien er een overload, overspeed of overheat is gedetecteerd moet de aandrijving direct stoppen.
 
-[Aandrijving.PNG](https://bitbucket.org/repo/7znBkG9/images/3412938919-Aandrijving.PNG)
+<![Aandrijving.PNG](https://bitbucket.org/repo/7znBkG9/images/3412938919-Aandrijving.PNG)-->
