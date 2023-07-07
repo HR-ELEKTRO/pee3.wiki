@@ -1,19 +1,10 @@
 # PEE30 - Project Electrical Engineering
-![testla.jpg](https://bitbucket.org/repo/7znBkG9/images/937343422-testla.jpg)
+
 
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "PEE30 - Project Electrical Engineering" te verspreiden.
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/PEE30/issues) aan.
-
-[Project Omschrijving](Project Omschrijving.md) | [Aandrijving](Aandrijving.md) | [Belasting](Belasting.md)  |  [Main Control Unit](Mcu.md)
-
-
-## Data Dictionary
-
-
-## Notulen 
-
 
 ## Datasheets
 
@@ -48,11 +39,9 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 
 - [i2c/I2C_PEE30.pdf](i2c/I2C_PEE30.pdf)
 
-
 ## MASTERCLASS
 
 * [Scrum](Presentaties/scrum.pdf)
-* [Power Control](Presentaties/ELEPEE30_Masterclass_2020-2021.pptx)
 
 ## Eisen aan eisen
 
