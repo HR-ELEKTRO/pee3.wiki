@@ -7,8 +7,12 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Datasheets
 
-- [Datasheet van de snelheidssensor](OPB819.pdf)
-- 
+- [Datasheet van de snelheidssensor](datasheets/OPB819.pdf)
+- [Datasheet van de TMP36 analoge temperatuursensor](datasheets/TMP36.pdf)
+- [Datasheet van de LM35DZ Analoge temperatuursensor](datasheet/LM35.pdf)
+- [Datasheet van de Load Cell amplifier](datasheet/load.pdf)
+- [Datasheet van de AHT20 temperatuur en luchtvochtigheidsensor](datasheet/AHT20.pdf)
+
 
 ## Beoordeling
 - [Beoordeling T1](Pee30_beoordeling.pdf)
@@ -17,7 +21,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Cursushandleiding
 
-- [Cursushandleiding_ELEPEE30 v1.5.pdf](Cursushandleiding_ELEPEE30 v1.5.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding_ELEPEE30](Cursushandleiding_PEE30.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding_ELEPEE30 EBook](Cursushandleiding_PEE30_ebook.pdf) om online te lezen
 
 ## Presentaties
 
@@ -28,8 +33,6 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 - [LES3](Presentaties/ELEPEE30_LES3_2020-2021.pptx)
 - [LES4](Presentaties/ELEPEE30_LES4_2022-2023.pptx)
 
-
-- [DFD0 - flessenverwerker](Presentaties/flessenverwerker2.jpg)
 
 ## I2C Master / Slave
 
