@@ -1,18 +1,14 @@
 # PEE30 - Project Electrical Engineering
 
 
-
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "PEE30 - Project Electrical Engineering" te verspreiden.
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/PEE30/issues) aan.
 
 ## Datasheets
 
-- [Datasheet van de motor](244478-da-01-en-Igarashi_Motor_SP_3657_50_12V.pdf)
 - [Datasheet van de snelheidssensor](OPB819.pdf)
-- [MPPT](MPPT tracking.pdf)
-- [Uitleg over mosfet's en IGBT driver circuits](FundamentalsofMosfetandIGBTgatedrivercircuits.pdf)
-
+- 
 
 ## Beoordeling
 - [Beoordeling T1](Pee30_beoordeling.pdf)
