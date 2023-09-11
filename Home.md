@@ -13,9 +13,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 - [Datasheet van de snelheidssensor](datasheets/OPB819.pdf)
 - [Datasheet van de TMP36 analoge temperatuursensor](datasheets/TMP36.pdf)
-- [Datasheet van de LM35DZ Analoge temperatuursensor](datasheet/LM35.pdf)
-- [Datasheet van de Load Cell amplifier](datasheet/load.pdf)
-- [Datasheet van de AHT20 temperatuur en luchtvochtigheidsensor](datasheet/AHT20.pdf)
+- [Datasheet van de LM35DZ Analoge temperatuursensor](datasheets/LM35.pdf)
+- [Datasheet van de Load Cell amplifier](datasheets/load.pdf)
+- [Datasheet van de AHT20 temperatuur en luchtvochtigheidsensor](datasheets/AHT20.pdf)
 
 
 ## Beoordeling
