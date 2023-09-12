@@ -16,6 +16,15 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Datasheet van de LM35DZ Analoge temperatuursensor](datasheets/LM35.pdf)
 - [Datasheet van de Load Cell amplifier](datasheets/load.pdf)
 - [Datasheet van de AHT20 temperatuur en luchtvochtigheidsensor](datasheets/AHT20.pdf)
+- [link naar de Pulse Sensor "Hartslag"](https://www.kiwi-electronics.com/nl/pulse-sensor-2515)
+- [link naar Thermistor](https://www.kiwi-electronics.com/nl/10k-precisie-epoxy-thermistor-1047)
+- [Link naar de Load Sensor 50 kg](https://www.kiwi-electronics.com/nl/load-sensor-50kg-2813)
+- [Link naar IR Afstandssensor 100cm tot 550cm](https://www.kiwi-electronics.com/nl/ir-afstandssensor-100cm-tot-550cm-gp2y0a710k-3088)
+- [Adafruit BH1750 Light Sensor](https://www.kiwi-electronics.com/nl/adafruit-bh1750-light-sensor-stemma-qt-qwiic-10401)
+- [Adafruit LTR390 UV light Sensor](https://www.kiwi-electronics.com/nl/adafruit-bh1750-light-sensor-stemma-qt-qwiic-10401)
+- [Adafruit AHT20 temperature and humidity Sensor](https://www.kiwi-electronics.com/nl/adafruit-aht20-temperature-humidity-sensor-breakout-board-stemma-qt-qwiic-10419)
+- [Link naar ICM20948 9DOF motion sensor board](https://www.kiwi-electronics.com/nl/icm20948-9dof-motion-sensor-breakout-10893)
+
 
 
 ## Beoordeling
