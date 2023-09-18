@@ -57,7 +57,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 
 ## Eisen aan eisen
 
-- [Good requirements](good_requirements.pdf)
+- [Good requirements](/docs/good_requirements.pdf)
 
 ## Extra studiemateriaal:
 
