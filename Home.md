@@ -25,7 +25,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Adafruit AHT20 temperature and humidity Sensor](https://www.kiwi-electronics.com/nl/adafruit-aht20-temperature-humidity-sensor-breakout-board-stemma-qt-qwiic-10419)
 - [Link naar ICM20948 9DOF motion sensor board](https://www.kiwi-electronics.com/nl/icm20948-9dof-motion-sensor-breakout-10893)
 
+## Microcontroller
 
+- [Microcontroller ESP32-C3-DevKitC-02](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/hw-reference/esp32c3/user-guide-devkitc-02.html)
 
 ## Beoordeling
 
