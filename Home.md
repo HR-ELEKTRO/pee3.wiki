@@ -19,6 +19,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [link naar de Pulse Sensor "Hartslag"](https://www.kiwi-electronics.com/nl/pulse-sensor-2515)
 - [link naar Thermistor](https://www.kiwi-electronics.com/nl/10k-precisie-epoxy-thermistor-1047)
 - [Link naar de Load Sensor 50 kg](https://www.kiwi-electronics.com/nl/load-sensor-50kg-2813)
+- [Link naar Loadcell 200 kg](https://www.tinytronics.nl/shop/en/sensors/weight-pressure-force/load-cells/load-cell-200kg)
 - [Link naar IR Afstandssensor 100cm tot 550cm](https://www.kiwi-electronics.com/nl/ir-afstandssensor-100cm-tot-550cm-gp2y0a710k-3088)
 - [Adafruit BH1750 Light Sensor](https://www.kiwi-electronics.com/nl/adafruit-bh1750-light-sensor-stemma-qt-qwiic-10401)
 - [Adafruit LTR390 UV light Sensor](https://www.kiwi-electronics.com/nl/adafruit-bh1750-light-sensor-stemma-qt-qwiic-10401)
