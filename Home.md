@@ -42,11 +42,12 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Presentaties
 
 De in de theorielessen gegeven presentaties kun je hier vinden:
-
-- [Kickoff](Presentaties/ELEPEE30_kickoff.pptx)
-- [LES1](Presentaties/ELEPEE30_LES1_2023-2024.pptx)
-- [LES2](Presentaties/ELEPEE30_LES2_2023-2024.pptx)
-- [LES3](Presentaties/ELEPEE30_LES4_2023-2024.pptx)
+|Presentaties in PPTX | Presentaties in pdf|
+|--|--|
+|[Kickoff](Presentaties/ELEPEE30_kickoff.pptx)|--|
+|[LES1](Presentaties/ELEPEE30_LES1_2023-2024.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2023-2024.pdf)|
+|[LES2](Presentaties/ELEPEE30_LES2_2023-2024.pptx)|[LES2](Presentaties/ELEPEE30_LES2_2023-2024.pptx)|
+|[LES3](Presentaties/ELEPEE30_LES4_2023-2024.pptx)|[LES3](Presentaties/ELEPEE30_LES4_2023-2024.pptx)|
 
 
 ## I2C Master / Slave
