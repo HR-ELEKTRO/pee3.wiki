@@ -46,8 +46,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 - [Kickoff](Presentaties/ELEPEE30_kickoff.pptx)
 - [LES1](Presentaties/ELEPEE30_LES1_2023-2024.pptx)
 - [LES2](Presentaties/ELEPEE30_LES2_2023-2024.pptx)
-- [LES3](Presentaties/ELEPEE30_LES3_2020-2021.pptx)
-- [LES4](Presentaties/ELEPEE30_LES4_2022-2023.pptx)
+- [LES3](Presentaties/ELEPEE30_LES4_2023-2024.pptx)
 
 
 ## I2C Master / Slave
