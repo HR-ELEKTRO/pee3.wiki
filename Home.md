@@ -42,6 +42,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Presentaties
 
 De in de theorielessen gegeven presentaties kun je hier vinden:
+
 |Presentaties in PPTX | Presentaties in pdf|
 |--|--|
 |[Kickoff](Presentaties/ELEPEE30_kickoff.pptx)|--|
