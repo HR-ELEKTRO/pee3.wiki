@@ -11,7 +11,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Datasheets
 
-- [Datasheet van de snelheidssensor](datasheets/OPB819.pdf)
+- [Datasheet van de lichtsluis](datasheets/OPB819.pdf)
 - [Datasheet van de TMP36 analoge temperatuursensor](datasheets/TMP36.pdf)
 - [Datasheet van de LM35DZ Analoge temperatuursensor](datasheets/LM35.pdf)
 - [Datasheet van de Load Cell amplifier](datasheets/load.pdf)
