@@ -7,7 +7,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 
 ## Opdracht
-[Opdracht](opdracht.md)
+- [Opdracht_ELEPEE30](Opdracht/Opdracht_PEE30.pdf) om dubbelzijdig af te drukken.
+- [Opdracht_ELEPEE30 EBook](Opdracht/Opdracht_PEE30_ebook.pdf) om online te lezen
+
 
 ## Datasheets
 
