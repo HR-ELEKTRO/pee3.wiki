@@ -53,13 +53,11 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |[LES3](Presentaties/ELEPEE30_LES4_2023-2024.pptx)|[LES3](Presentaties/ELEPEE30_LES4_2023-2024.pdf)|
 |[LES4](Presentaties/PEE30_les5.pptx)|[LES4](Presentaties/PEE30_les5.pdf)|
 
-## I2C Master / Slave
-
-- [i2c/I2C_PEE30.pdf](i2c/I2C_PEE30.pdf)
 
 ## MASTERCLASS
 
-* [Scrum](Presentaties/scrum.pdf)
+* Volgt
+<!--[Scrum](Presentaties/scrum.pdf)-->
 
 ## Eisen aan eisen
 
