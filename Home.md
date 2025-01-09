@@ -34,9 +34,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Beoordeling
 
-##Masterclasses
--[Masterclass Video pdf](Presentaties/Video_Master_Class.pdf) 
--[Masterclass Video PPT](Presentaties/Video_Master_Class.pptx)
+## Masterclasses
+- [Masterclass Video pdf](Presentaties/Video_Master_Class.pdf) 
+- [Masterclass Video PPT](Presentaties/Video_Master_Class.pptx)
 
 
 ## Cursushandleiding
