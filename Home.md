@@ -51,7 +51,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |Presentaties in PPTX | Presentaties in pdf|
 |--|--|
 
-<|[LES1](Presentaties/ELEPEE30_LES1_2023-2024.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2023-2024.pdf)|>
+<!--|[LES1](Presentaties/ELEPEE30_LES1_2023-2024.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2023-2024.pdf)|-->
 
 
 
