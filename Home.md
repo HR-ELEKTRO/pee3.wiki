@@ -5,6 +5,9 @@ Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotec
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/PEE30/issues) aan.
 
+## Cursushandleiding
+
+- [Cursushandleiding_ELEPEE30](Cursushandleiding_PEE30_2025.pdf) 
 
 ## Opdracht
 - [Opdracht_ELEPEE30](Opdracht/Opdracht_PEE30.pdf) om dubbelzijdig af te drukken.
@@ -38,11 +41,6 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Masterclass Video pdf](Presentaties/Video_Master_Class.pdf) 
 - [Masterclass Video PPT](Presentaties/Video_Master_Class.pptx)
 
-
-## Cursushandleiding
-
-- [Cursushandleiding_ELEPEE30](Cursushandleiding_PEE30.pdf) om dubbelzijdig af te drukken.
-- [Cursushandleiding_ELEPEE30 EBook](Cursushandleiding_PEE30_ebook.pdf) om online te lezen
 
 ## Presentaties
 
