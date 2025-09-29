@@ -50,6 +50,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |--|--|
 |[LES1](Presentaties/ELEPEE30_LES1_2025.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2025.pdf)|
 |[LES2](Presentaties/ELEPEE30_LES2_2025.pptx)|[LES2](Presentaties/ELEPEE30_LES2_2025.pdf)|
+|[LES3 (week 5)](Presentaties/ELEPEE30_LES3_2025-2026.pptx)|[LES3](Presentaties/ELEPEE30_LES3_2025-2026.pdf)|
 
 
 
