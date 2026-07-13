@@ -1,9 +1,8 @@
-# PEE30 - Project Electrical Engineering
+# PEE3 - Project Electrical Engineering
 
+Deze repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "PEE3 - Project Electrical Engineering" te verspreiden.
 
-Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "PEE30 - Project Electrical Engineering" te verspreiden.
-
-De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/PEE30/issues) aan.
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/HR-ELEKTRO/PEE3/issues) aan.
 
 ## Cursushandleiding
 
@@ -51,8 +50,6 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |[LES1](Presentaties/ELEPEE30_LES1_2025.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2025.pdf)|
 |[LES2](Presentaties/ELEPEE30_LES2_2025.pptx)|[LES2](Presentaties/ELEPEE30_LES2_2025.pdf)|
 |[LES3 (week 5)](Presentaties/ELEPEE30_LES3_2025-2026.pptx)|[LES3](Presentaties/ELEPEE30_LES3_2025-2026.pdf)|
-
-
 
 ## MASTERCLASS
 
