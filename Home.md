@@ -38,7 +38,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Masterclasses
 - [Masterclass Video pdf](Presentaties/Video_Master_Class.pdf) 
-- [Masterclass Video PPT](Presentaties/Video_Master_Class.pptx)
+- [Masterclass Video PPT](https://bitbucket.org/HR_ELEKTRO/pee30/downloads/Video_Master_Class.pptx)
 
 
 ## Presentaties
