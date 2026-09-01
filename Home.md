@@ -8,9 +8,6 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 - [Cursushandleiding_ELEPEE30](Cursushandleiding_PEE30_2025.pdf) 
 
-## Opdracht
-- [Opdracht_ELEPEE30](Opdracht/Opdracht_PEE30.pdf) om dubbelzijdig af te drukken.
-- [Opdracht_ELEPEE30 EBook](Opdracht/Opdracht_PEE30_ebook.pdf) om online te lezen
 
 
 ## Datasheets
@@ -44,12 +41,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Presentaties
 
 De in de theorielessen gegeven presentaties kun je hier vinden:
+* Volgt
 
-|Presentaties in PPTX | Presentaties in pdf|
-|--|--|
-|[LES1](Presentaties/ELEPEE30_LES1_2025.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2025.pdf)|
-|[LES2](Presentaties/ELEPEE30_LES2_2025.pptx)|[LES2](Presentaties/ELEPEE30_LES2_2025.pdf)|
-|[LES3 (week 5)](Presentaties/ELEPEE30_LES3_2025-2026.pptx)|[LES3](Presentaties/ELEPEE30_LES3_2025-2026.pdf)|
 
 ## MASTERCLASS
 
