@@ -41,7 +41,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Presentaties
 
 De in de theorielessen gegeven presentaties kun je hier vinden:
-* Volgt
+|Presentaties in PPTX | Presentaties in pdf|
+|--|--|
+|[LES1](Presentaties/ELEPEE30_LES1_2025.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2025.pdf)|
 
 
 ## MASTERCLASS
