@@ -8,7 +8,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 - [Cursushandleiding_ELEPEE30](Cursushandleiding_PEE30_2025.pdf) 
 
-
+## Opdracht
+- [Opdracht_ELEPEE30](Opdracht/Opdracht_PEE30.pdf) om dubbelzijdig af te drukken.
+- [Opdracht_ELEPEE30 EBook](Opdracht/Opdracht_PEE30_ebook.pdf) om online te lezen
 
 ## Datasheets
 
