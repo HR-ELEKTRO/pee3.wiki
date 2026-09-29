@@ -48,6 +48,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |[LES1](Presentaties/ELEPEE30_LES1_2025.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2025.pdf)|
 |[LES2](Presentaties/ELEPEE30_LES2_2025.pptx)|[LES2](Presentaties/ELEPEE30_LES2_2025.pdf)|
 |[LES3](Presentaties/ELEPEE30_LES3_2026-2027.pptx)|[LES3](Presentaties/ELEPEE30_LES3_2026-2027.pdf)|
+|[LES4](Presentaties/ELEPEE30_LES4_2026-2027.pptx)|[LES4](Presentaties/ELEPEE30_LES4_2026-2027.pdf)|
 
 
 ## MASTERCLASS
