@@ -43,12 +43,12 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Presentaties
 
 De in de theorielessen gegeven presentaties kun je hier vinden:
-|Presentaties in PPTX | Presentaties in pdf|
-|--|--|
-|[LES1](Presentaties/ELEPEE30_LES1_2025.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2025.pdf)|
-|[LES2](Presentaties/ELEPEE30_LES2_2025.pptx)|[LES2](Presentaties/ELEPEE30_LES2_2025.pdf)|
-|[LES3](Presentaties/ELEPEE30_LES3_2026-2027.pptx)|[LES3](Presentaties/ELEPEE30_LES3_2026-2027.pdf)|
-|[LES4](Presentaties/ELEPEE30_LES4_2026-2027.pptx)|[LES4](Presentaties/ELEPEE30_LES4_2026-2027.pdf)|
+|Presentatie | PPTX | pdf|
+|--|--|--|
+|Les 1: Functionele analyse DCD|[LES1](Presentaties/ELEPEE30_LES1_2025.pptx)|[LES1](Presentaties/ELEPEE30_LES1_2025.pdf)|
+|Les 2: Functionele analyse DFD|[LES2](Presentaties/ELEPEE30_LES2_2025.pptx)|[LES2](Presentaties/ELEPEE30_LES2_2025.pdf)|
+|Les 3: Functionele analyse CSPEC|[LES3](Presentaties/ELEPEE30_LES3_2026-2027.pptx)|[LES3](Presentaties/ELEPEE30_LES3_2026-2027.pdf)|
+|Les 4: Architectuur|[LES4](Presentaties/ELEPEE30_LES4_2026-2027.pptx)|[LES4](Presentaties/ELEPEE30_LES4_2026-2027.pdf)|
 
 
 ## MASTERCLASS
